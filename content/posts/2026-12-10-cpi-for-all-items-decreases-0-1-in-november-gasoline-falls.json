@@ -1,0 +1,19 @@
+{
+  "slug": "2026-12-10-cpi-for-all-items-decreases-0-1-in-november-gasoline-falls",
+  "title": "CPI for all items decreases 0.1% in November; gasoline falls",
+  "date": "2026-12-10T13:00:44Z",
+  "type": "Official Release",
+  "topic": "Inflation",
+  "author": "US Bureau of Labor Statistics",
+  "authorRole": "",
+  "provider": "US Bureau of Labor Statistics",
+  "official": true,
+  "summary": "In November, the Consumer Price Index for All Urban Consumers fell 0.1 percent, seasonally adjusted (SA), and rose 3.7 percent over the last 12 months, not seasonally adjusted (NSA). The index for all items less food…",
+  "image": null,
+  "bodyHtml": "<p>In November, the Consumer Price Index for All Urban Consumers fell 0.1 percent, seasonally adjusted (SA), and rose 3.7 percent over the last 12 months, not seasonally adjusted (NSA). The index for all items less food and energy rose 0.2 percent in November (SA), up 2.9 percent over the year (NSA).</p>",
+  "source": {
+    "agency": "US Bureau of Labor Statistics",
+    "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+    "feed": "https://www.bls.gov/feed/cpi.rss"
+  }
+}
